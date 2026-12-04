@@ -8,7 +8,7 @@
     "fec": "3/4",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "sports"
+    "category": "رياضة"
   },
   {
     "id": "2",
@@ -19,7 +19,7 @@
     "fec": "3/4",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "sports"
+    "category": "رياضة"
   },
   {
     "id": "3",
@@ -30,7 +30,7 @@
     "fec": "2/3",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "sports"
+    "category": "رياضة"
   },
   {
     "id": "4",
@@ -41,7 +41,7 @@
     "fec": "5/6",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "sports"
+    "category": "رياضة"
   },
   {
     "id": "5",
@@ -52,10 +52,21 @@
     "fec": "5/6",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "sports"
+    "category": "رياضة"
   },
   {
     "id": "6",
+    "name": "On Time Sports 1 HD",
+    "frequency": "11861",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "رياضة"
+  },
+  {
+    "id": "7",
     "name": "Abu Dhabi TV",
     "frequency": "11411",
     "polarization": "H",
@@ -63,10 +74,131 @@
     "fec": "3/4",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "series"
+    "category": "مسلسلات"
   },
   {
-    "id": "7",
+    "id": "8",
+    "name": "DMC Drama",
+    "frequency": "12092",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "مسلسلات"
+  },
+  {
+    "id": "9",
+    "name": "CBC Drama",
+    "frequency": "11785",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "مسلسلات"
+  },
+  {
+    "id": "10",
+    "name": "MBC Masr 2",
+    "frequency": "12322",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "مسلسلات"
+  },
+  {
+    "id": "11",
+    "name": "Rotana Cinema",
+    "frequency": "12226",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أفلام"
+  },
+  {
+    "id": "12",
+    "name": "MBC2",
+    "frequency": "11470",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أفلام"
+  },
+  {
+    "id": "13",
+    "name": "Al Hayat Cinema",
+    "frequency": "12206",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أفلام"
+  },
+  {
+    "id": "14",
+    "name": "Spacetoon",
+    "frequency": "11785",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أطفال"
+  },
+  {
+    "id": "15",
+    "name": "Cartoon Network Arabic",
+    "frequency": "12226",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أطفال"
+  },
+  {
+    "id": "16",
+    "name": "Toyor Al Janah",
+    "frequency": "11315",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أطفال"
+  },
+  {
+    "id": "17",
+    "name": "Karamish Kids",
+    "frequency": "11391",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "7/8",
+    "quality": "SD",
+    "status": "مفتوح",
+    "category": "أطفال"
+  },
+  {
+    "id": "18",
+    "name": "Majid Kids TV",
+    "frequency": "11411",
+    "polarization": "H",
+    "symbolRate": "30000",
+    "fec": "3/4",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "أطفال"
+  },
+  {
+    "id": "19",
     "name": "Al Jazeera",
     "frequency": "10971",
     "polarization": "V",
@@ -74,10 +206,32 @@
     "fec": "5/6",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "news"
+    "category": "إخباري"
   },
   {
-    "id": "8",
+    "id": "20",
+    "name": "Al Arabiya",
+    "frequency": "11747",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "إخباري"
+  },
+  {
+    "id": "21",
+    "name": "Extra News",
+    "frequency": "11785",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "إخباري"
+  },
+  {
+    "id": "22",
     "name": "Nile TV International",
     "frequency": "12054",
     "polarization": "V",
@@ -85,21 +239,120 @@
     "fec": "5/6",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "news"
+    "category": "إخباري"
   },
   {
-    "id": "9",
-    "name": "France 24 English",
-    "frequency": "11977",
+    "id": "23",
+    "name": "France 24 Arabic",
+    "frequency": "12303",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "إخباري"
+  },
+  {
+    "id": "24",
+    "name": "National Geographic Abu Dhabi",
+    "frequency": "11411",
+    "polarization": "H",
+    "symbolRate": "30000",
+    "fec": "3/4",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "وثائقي"
+  },
+  {
+    "id": "25",
+    "name": "Al Jazeera Documentary",
+    "frequency": "12523",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "وثائقي"
+  },
+  {
+    "id": "26",
+    "name": "Al Nas TV",
+    "frequency": "11430",
     "polarization": "V",
     "symbolRate": "27500",
     "fec": "5/6",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "news"
+    "category": "ديني"
   },
   {
-    "id": "10",
+    "id": "27",
+    "name": "Quran Kareem TV",
+    "frequency": "12149",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "ديني"
+  },
+  {
+    "id": "28",
+    "name": "Sunnah TV",
+    "frequency": "12149",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "ديني"
+  },
+  {
+    "id": "29",
+    "name": "Rotana Music",
+    "frequency": "11843",
+    "polarization": "H",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "موسيقى"
+  },
+  {
+    "id": "30",
+    "name": "CBC Sofra",
+    "frequency": "11785",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "طبخ"
+  },
+  {
+    "id": "31",
+    "name": "DMC",
+    "frequency": "12092",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "منوعات"
+  },
+  {
+    "id": "32",
+    "name": "MBC Masr",
+    "frequency": "12015",
+    "polarization": "V",
+    "symbolRate": "27500",
+    "fec": "5/6",
+    "quality": "HD",
+    "status": "مفتوح",
+    "category": "منوعات"
+  },
+  {
+    "id": "33",
     "name": "Nilesat Network Scan (تردد شامل)",
     "frequency": "12341",
     "polarization": "H",
@@ -107,6 +360,6 @@
     "fec": "3/4",
     "quality": "HD",
     "status": "مفتوح",
-    "category": "variety"
+    "category": "منوعات"
   }
 ]
